@@ -1,7 +1,7 @@
 ## Sprint O Development Logs
 
 ### 1.
-|구분| |
+|구분|내용|
 |---|--|
 |Task ID|O|
 |Status|`[Not started, Started, Completed, Incomplete, Hold]`|
