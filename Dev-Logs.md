@@ -1,4 +1,5 @@
 팀원들의 활동 기록을 정리합니다.
+- [Dev Log 템플릿](Dev-Log-Template)
 
 ## Development Logs
 
