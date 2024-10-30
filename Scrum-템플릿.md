@@ -1,5 +1,5 @@
-# YYYY/MM/DD Scrum (Sprint O)
+# Oth Scrum (Sprint O)
 
-<p align="right">참석자: OOO, OOO, OOO</p>
+<p align="right">YYYY.MM.DD, 참석자: OOO, OOO, OOO</p>
 
 contents
