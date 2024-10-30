@@ -15,4 +15,4 @@
 ## 회의록
 |Title|Date|Duration|Participants|
 |-----|----|--------|------------|
-|[1st scrum (Sprint 1)](1st-scrum-sprint-1)|2024/11/31|-|All|
+|[1st scrum (Sprint 1)](1st-scrum-sprint-1)|2024/10/31|-|All|
