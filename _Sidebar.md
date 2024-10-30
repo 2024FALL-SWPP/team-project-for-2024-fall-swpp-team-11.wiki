@@ -1,16 +1,20 @@
 # Pages
 [Home](Home)
 
-## 기획문서
+## Documents
+[Project Proposal](Project-Proposal)
 
-- [개발 계획서_제출용](개발-계획서)
-- [개발 계획서_구글 독스](https://docs.google.com/document/d/16g4zAPy-YUqf5FzcTSSyOfKZDwdfpcAVDTTE5MEycIc/edit?usp=sharing)
+[Game Design Document (TBC](Game-Design-Document)
 
-## 팀 규칙
 
-- [팀 규칙](팀-규칙)
+## Development Process
+[Team Practices](Team-Practices)
 
-## 기록
+[CI/CD (TBC)](CI-CD)
 
-- [회의록 목록](회의록-목록)
-- [개발 로그](개발-로그)
+## Project Logs
+[Sprint Meeting Logs](Sprint-Meeting-Logs)
+
+[Scrum Logs](Scrum-Logs)
+
+[Dev Logs](Dev-Logs)
