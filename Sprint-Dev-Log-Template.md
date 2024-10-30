@@ -5,6 +5,7 @@
 |---|--|
 |Task ID|O|
 |Status|`[Not started, Started, Completed, Incomplete, Hold]`|
+|진행일|MM/DD|
 |진행 시간|HH:MM - HH:MM (H시간 M분)|
 |장소| (장소)|
 |참가자(역할)|OOO(Navigator), OOO(Driver)|
