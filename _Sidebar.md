@@ -3,11 +3,11 @@
 
 ## Documents
 - [Project Proposal](Project-Proposal)
-- [Game Design Document (TBC)](Game-Design-Document)
+- [Game Design Document (TBD)](Game-Design-Document)
 
 ## Development Process
 - [Team Practices](Team-Practices)
-- [CI/CD (TBC)](CI-CD)
+- [CI/CD (TBD)](CI-CD)
 
 ## Project Logs
 - [Sprint Meeting Logs](Sprint-Meeting-Logs)
