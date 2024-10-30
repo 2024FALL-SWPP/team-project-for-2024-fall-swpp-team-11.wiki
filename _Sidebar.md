@@ -3,7 +3,7 @@
 
 ## Documents
 - [Project Proposal](Project-Proposal)
-- [Game Design Document (TBC](Game-Design-Document)
+- [Game Design Document (TBC)](Game-Design-Document)
 
 ## Development Process
 - [Team Practices](Team-Practices)
