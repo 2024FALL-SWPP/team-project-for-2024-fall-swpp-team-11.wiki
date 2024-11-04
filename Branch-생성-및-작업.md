@@ -10,7 +10,7 @@
 ### 2. Pull origin `dev`
 `origin`에서 `upstream`과 sync된 내용(다른 팀원들의 작업 내용)을 내가 작업할 로컬 환경에도 가져와야 함
 ```
-git branch dev
+git checkout dev
 git pull
 ```
 처음 `git pull`을 입력하면 git은 내 local branch가 remote `origin`의 어느 branch와 연결되어있는지 모르기 때문에 pull이 실패할 수 있음(이름이 같아도 안됨). 아래 명령어를 먼저 실행하여 로컬 브랜치와 원격 브랜치를 연결
