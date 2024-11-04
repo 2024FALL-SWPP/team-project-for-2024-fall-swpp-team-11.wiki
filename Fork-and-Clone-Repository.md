@@ -11,6 +11,12 @@ Github의 `upstream` 레포에서 `fork`를 눌러 개인 계정으로 가져올
 </p>
 개인 레포에서 작업 후, 완료된 작업은 `upstream` 레포에 pull request를 업로드하여 contribute 가능
 
+### Fork `dev`
+처음 fork하면 `upstream`에 있는 다른 branch들이 `origin`에는 보이지 않음. 개인 레포에서 manual하게 새 branch를 생성하여 `upstream`의 branch에 연결
+<p align="center">
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/abe0ca94-9e56-4ba2-9243-c586c1a0b669">
+</p>
+
 ## Clone Repository
 개인 레포 (`origin`)을 local로 clone
 ```
