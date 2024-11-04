@@ -2,9 +2,10 @@
 <p align="right"> 작성자: 박정훈 </p>
 
 ### 1. Sync Upstream
-`origin` 레포는 개개인의 작업만 담겨있기에, 그 사이에 `upstream`에는 다른 팀원들이 작업한 내용이 반영되었을 수 있음. 브랜치를 새로 만들기 전에는 `Sync fork`를 눌러 레포가 최신 상태임을 확인하여야 함
+`origin` 레포는 개개인의 작업만 담겨있기에, 그 사이에 `upstream`에는 다른 팀원들이 작업한 내용이 반영되었을 수 있음. 브랜치를 새로 만들기 전에는 `Sync fork`를 눌러 레포가 최신 상태임을 확인하여야 함. 이때 **`dev` branch가 up-to-date인 상태가 되도록 sync**
 <p align="center">
-<img width="465" alt="image" src="https://github.com/user-attachments/assets/005a41c9-70cf-4131-84cb-e29984067faa">
+<img src="https://github.com/user-attachments/assets/b05b8b63-7b37-4035-977d-62be589291ab">
+
 </p>
 
 ### 2. Pull origin `dev`
