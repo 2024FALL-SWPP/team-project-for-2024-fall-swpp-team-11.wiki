@@ -16,8 +16,8 @@ git pull
 ```
 처음 `git pull`을 입력하면 git은 내 local branch가 remote `origin`의 어느 branch와 연결되어있는지 모르기 때문에 pull이 실패할 수 있음(이름이 같아도 안됨). 아래 명령어를 먼저 실행하여 로컬 브랜치와 원격 브랜치를 연결
 ```
-git branch --set-upstream-to=origin/<remote-branch> <local-branch>
-(ex) git branch --set-upstream-to=origin/dev dev
+git push --set-upstream origin <branch-name>
+(ex) git branch --set-upstream origin dev
 ```
 
 >**`main`을 pull하지 않는 이유?** 해도 OK. 하지만 실제 branch는 `dev` branch에서 생성할 것이기 때문에, `dev`는 무조건 pull 해줘야 함
@@ -51,6 +51,6 @@ git push
 ```
 마찬가지로, 한번도 `origin`의 branch와 연결한 적이 없다면, 관련 에러 메세지가 뜰 수 있음. 아래 명령어로 연결해주면 됨.
 ```
-git branch --set-upstream-to=origin/<remote-branch> <local-branch>
+git push --set-upstream origin <branch-name>
 ```
 마찬가지로 만약 git hooks이 설치되어 있고, 기타 team practice를 위반하는 내용이 있으면 push가 안될 수 있음. 해당 내용을 수정하는 commit을 다시 작성하여 push.
