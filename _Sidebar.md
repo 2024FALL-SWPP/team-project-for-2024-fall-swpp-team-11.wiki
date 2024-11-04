@@ -8,7 +8,7 @@
 
 ## Development Process
 - [Team Practices](Team-Practices)
-- [Github Usage Guide](Github-Usage-Guide]
+- [Github Usage Guide](Github-Usage-Guide)
 - [CI/CD (TBD)](CI-CD)
 
 ## Project Logs
