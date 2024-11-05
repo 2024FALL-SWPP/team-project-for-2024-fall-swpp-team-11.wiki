@@ -1,4 +1,9 @@
-PR을 날린 개발자가 `origin: feat-branch -> upstream: dev`로 PR을 날린 것이 아닌, **`origin: feat-branch -> upstream: feat-branch`로 먼저 날려서 merge한 후 `upstream: feat-branch -> upstream: dev`로 PR을 날린 경우**, `upstream` 레포지토리에 해당 feature branch가 존재하기 때문에, PR merge 전에 해당 브랜치를 clone해서 확인해볼 수 있다.
+PR을 날린 개발자가 `origin: feat-branch -> upstream: dev`로 PR을 날린 것이 아닌, **`origin: feat-branch -> upstream: feat-branch`로 먼저 날려서 merge한 후 `upstream: feat-branch -> upstream: dev`로 PR을 날린 경우**에는 `upstream` 레포지토리에 해당 feature branch가 존재하기 때문에, PR merge 전에 해당 브랜치를 clone해서 확인해볼 수 있다.
+
+<p align="center">
+<img width="300" src="https://github.com/user-attachments/assets/62cd5481-bbf3-493b-9662-56a04beb9739"> <br>
+SWPP 레포에도 존재하는 feature branch
+</p>
 
 ### 1. git clone (SWPP repo)
 ```
