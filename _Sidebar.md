@@ -15,3 +15,6 @@
 - [Sprint Meeting Logs](Sprint-Meeting-Logs)
 - [Scrum Logs](Scrum-Logs)
 - [Dev Logs](Dev-Logs)
+
+## Submissions
+- [Sprint 1](Sprint-1-Submission)
