@@ -71,3 +71,123 @@
 |참가자(역할)|안성희(Driver)|
 |Description|3D 마을 맵 빌딩|
 |업무 자료|[Drive Link](https://1drv.ms/f/c/0e0207ee292645b4/Evi4Lb5fv4JNmopB1E-9pksBnh-TbEW8lATvZpxh8wA0MQ?e=vNBfkO)|
+
+### 7.
+|구분|내용|
+|---|--|
+|Task ID|2|
+|Status|Started|
+|진행일|11/03|
+|진행 시간|19:00 ~ 22:00 (3시간 0분)|
+|장소|집|
+|참가자(역할)|김준서(Driver)|
+|Description|NPC 찾고 2D 월드에서 어떻게 표현될지 탐색|
+|업무 자료|[Drive Link](https://1drv.ms/f/c/0e0207ee292645b4/Ehi0h60ABflBq0kXRa1O3REB08__kx2algl9P69W-Rb_YQ?e=V2hLUO)|
+
+### 8.
+|구분|내용|
+|---|--|
+|Task ID|5|
+|Status|Complete|
+|진행일|11/03|
+|진행 시간|18:30 ~ 12:30 (6시간 0분)|
+|장소|카페 & 집|
+|참가자(역할)|김시현(Driver)|
+|Description|팀원들이 올려준 asset으로 던전 내부 2D, 3D 맵 제작|
+|업무 자료|[Drive Link](https://1drv.ms/f/c/0e0207ee292645b4/EqAIrtpFIulJlWmJoWWjVnABX9ktx_lWFD_xMUNHiLLhDw?e=2KbhtC)|
+
+### 9.
+|구분|내용|
+|---|--|
+|Task ID|3|
+|Status|Complete|
+|진행일|11/03|
+|진행 시간|20:00 ~ 02:00 (6시간 0분)|
+|장소|집|
+|참가자(역할)|안성희(Driver)|
+|Description|마을 2D, 3D 맵 제작, 블렌더로 마법진 제작|
+|업무 자료|[Drive Link](https://1drv.ms/f/c/0e0207ee292645b4/Ejv-hiG0c9xFh-QND1Ada5UBakzqyaei8DAKPKJpitpz5w?e=pMnmD6)|
+
+### 10.
+|구분|내용|
+|---|--|
+|Task ID|9, 11|
+|Status|Complete|
+|진행일|11/04|
+|진행 시간|13:00 ~ 18:00 (5시간 0분)|
+|장소|학교|
+|참가자(역할)|박정훈(PM)|
+|Description|Github 사용 가이드 작성 및 pre-commit hook 개발|
+|업무 자료|[PR Link](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/pull/7)|
+
+### 11.
+|구분|내용|
+|---|--|
+|Task ID|2|
+|Status|Complete|
+|진행일|11/04|
+|진행 시간|14:00 ~ 17:00 (3시간 0분)|
+|장소|301동|
+|참가자(역할)|김준서(Driver)|
+|Description|3D npc 필요한 것 찾고 2d로 변환 후 PR|
+|업무 자료|[Drive Link](https://1drv.ms/f/c/0e0207ee292645b4/EvjhAVZBGw9OtZSatk2J650B_au9Ug_hR-7nOGtYiWcCBA?e=89zIyE)|
+
+### 12.
+|구분|내용|
+|---|--|
+|Task ID|4|
+|Status|Complete|
+|진행일|11/04|
+|진행 시간|00:00 ~ 03:00 (3시간)|
+|장소|집|
+|참가자(역할)|변민규(Driver)|
+|Description|3D Store 제작|
+|업무 자료|[Drive Link](https://1drv.ms/f/c/0e0207ee292645b4/EndtLb6JzRlBh_d-KF6ryRwBFWIw5oAoQkApAPOArWCsyQ?e=PnBzjT)|
+
+### 13.
+|구분|내용|
+|---|--|
+|Task ID|7|
+|Status|Complete|
+|진행일|11/04|
+|진행 시간|13:00 ~ 17:00 (4시간 0분)|
+|장소|301동|
+|참가자(역할)|김시현(Driver)|
+|Description|용사의 집 3D, 2D 제작 후 PR|
+|업무 자료|[Drive Link](https://1drv.ms/f/c/0e0207ee292645b4/Ejc8e9OghcNNifrFmbuEUA8B5OzCOUYMjqu2rhmm31Erfg?e=JSU3ka)|
+
+### 14.
+|구분|내용|
+|---|--|
+|Task ID|18|
+|Status|Complete|
+|진행일|11/05|
+|진행 시간|09:30 ~ 12:00 (2시간 30분)|
+|장소|301동|
+|참가자(역할)|김준서(Driver)|
+|Description|3D 상에서 캐릭터 클래스 짜고 기본 움직임 구현|
+|업무 자료|[Drive Link](https://1drv.ms/f/c/0e0207ee292645b4/EvmoHnlsbtFIrCXEHbJGXzQBNAExpp-zrBm8oxuwGkQUBw?e=7Rp27F)|
+
+### 15.
+|구분|내용|
+|---|--|
+|Task ID|8|
+|Status|Complete|
+|진행일|11/04|
+|진행 시간|09:00 - 12:00 (3시간)|
+|장소|집|
+|참가자(역할)|변민규(Driver)|
+|Description|필요한 3D/2D 아이템 찾기/매시.|
+|업무 자료|[Drive Link](https://1drv.ms/f/c/0e0207ee292645b4/EndtLb6JzRlBh_d-KF6ryRwBFWIw5oAoQkApAPOArWCsyQ?e=PnBzjT)|
+
+### 16.
+|구분|내용|
+|---|--|
+|Task ID|U-1, U-2|
+|Status|Complete, Incomplete|
+|진행일|11/05|
+|진행 시간|09:00 ~ 12:00 (3시간 00분), 14:00 ~ 16:00, 22:00 ~ 24:00 (4시간 00분)|
+|장소|301동, 집|
+|참가자(역할)|박정훈(Driver, PM)|
+|Description|에셋 병합 충돌 해결 <br> 스프린트 1 계획 회의록 정리, 스프린트 1 회고 회의록 작성|
+|업무 자료|[Merge PR Link](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/pull/20), [Main Merge PR Link](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/pull/23), [스프린트 1 계획 회의록](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)|
