@@ -6,3 +6,4 @@
 |Name|Date|
 |-----|-------|
 |[Sprint 1 Dev Log](Sprint-1-Dev-Log)|10/23-11/05|
+|[Sprint 2 Dev Log](Sprint-2-Dev-Log)|11/06-11/19|
