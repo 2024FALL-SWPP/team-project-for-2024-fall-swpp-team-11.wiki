@@ -28,8 +28,10 @@ Rebirth 프로젝트를 관리하기 위한 team practice를 설명하는 페이
 - Conflict 방지를 위해서 다른 팀원이 동일한 scene, prefab을 수정하지 않습니다. 다른 팀원의 에셋을 수정해야할 경우, 원본 파일은 그대로 두고 복사해서 복사본을 수정합니다. 해당 에셋에 대한 병합은 마지막에 한 번만 진행합니다.
 
 ## Code
-coding convention (linting, ...
+[Pre-commit Git Hook](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/wiki/Git-Hooks)으로 format 통일
 
 ## Test
 
 ## Team Communication
+- sprint meeting, scrum
+- github issue
