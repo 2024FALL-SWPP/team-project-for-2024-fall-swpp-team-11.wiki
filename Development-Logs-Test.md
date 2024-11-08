@@ -1,25 +1,25 @@
 # Development Logs
 
 
-### log d677e180-15b7-4320-9c70-8f9ff472e846
+### Log (d677e180-15b7-4320-9c70-8f9ff472e846)
 
 |구분|내용|
 |---|--|
-|Task ID|U-2 14 18 19|
-|작업자|박정훈|
+|Task ID|U-2, 14, 18, 19|
+|작업자||
 |Status|Completed|
 |진행일|23/11/06|
 |진행 시간|09:00 ~ 19:00 (10시간 00분)|
 |장소|학교 여기저기|
 |참가자(역할)|driver, PM|
 |작업 내용|보고서 작성, 3D 던전 및 용사의 집 merge|
-|비고|<https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/pull/26|PR#26>, <https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/pull/27|PR#27>, <https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/wiki/Sprint-1-Submission|Sprint 1 제출 자료>|
+|비고||
 
-### log 4a556cba-a458-4d81-a7d0-15d54caf8867
+### Log (4a556cba-a458-4d81-a7d0-15d54caf8867)
 
 |구분|내용|
 |---|--|
-|Task ID|13 18 19|
+|Task ID|13, 18, 19|
 |작업자||
 |Status|completed|
 |진행일|23/11/06|
@@ -28,8 +28,9 @@
 |참가자(역할)|participant, driver|
 |작업 내용|스프린트2 계획 회의에 참여하고 용사의 집과 던전을 머지하였습니다.|
 |비고||
+|업무 자료|![Drive Link](https://drive.google.com/file/d/1jzhdG2X-j3CVhpJS4udPdgp_n5s8kCHs/view?usp=drivesdk)|
 
-### log 56cf101b-3f3c-4660-9d00-5593fe645bf6
+### Log (56cf101b-3f3c-4660-9d00-5593fe645bf6)
 
 |구분|내용|
 |---|--|
@@ -41,9 +42,9 @@
 |장소|학교|
 |참가자(역할)|PM|
 |작업 내용|Wiki page를 PDF로 변환하는 툴 제작|
-|비고|<https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/wiki/Sprint-1-Submission|Sprint 1 제출 자료>|
+|비고||
 
-### log 19400e56-4e7e-4c58-8b5c-e3f5d2d24ec5
+### Log (19400e56-4e7e-4c58-8b5c-e3f5d2d24ec5)
 
 |구분|내용|
 |---|--|
