@@ -1,4 +1,4 @@
-# 1st Scrum (Sprint 1)
+# 1st Scrum (Sprint 2)
 
 <p align="right">2024.11.09, 참석자: 전원</p>
 
