@@ -5,6 +5,7 @@
 ## Documents
 - [Project Proposal](Project-Proposal)
 - [Game Design Document (TBD)](Game-Design-Document)
+- [Design Pattern](Design-Pattern)
 
 ## Development Process
 - [Team Practices](Team-Practices)
