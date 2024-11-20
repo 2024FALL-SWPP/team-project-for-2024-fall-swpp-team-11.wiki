@@ -1,6 +1,6 @@
 # 프로젝트 명: Rebirth
 
-[Link to Google Docs](https://docs.google.com/document/d/16g4zAPy-YUqf5FzcTSSyOfKZDwdfpcAVDTTE5MEycIc/edit?usp=sharing)
+[Link to Google Docs](https://docs.google.com/spreadsheets/d/1-_pVbyEfGjM-JUC4j-jYQNady4EYxyELXO9fU0Pp_v4/edit?gid=1533464390#gid=1533464390)
 
 ## 1. Team 
 ### 1.1. 팀 명 및 소개

@@ -14,4 +14,4 @@
 
 ## Project Management
 - ### [Project Proposal](Project-Proposal)
-- ### [Schedule](https://docs.google.com/spreadsheets/d/1-_pVbyEfGjM-JUC4j-jYQNady4EYxyELXO9fU0Pp_v4/edit?pli=1&gid=1533464390#gid=1533464390)
+- ### [Schedule](https://docs.google.com/spreadsheets/d/1-_pVbyEfGjM-JUC4j-jYQNady4EYxyELXO9fU0Pp_v4/edit?gid=1533464390#gid=1533464390)

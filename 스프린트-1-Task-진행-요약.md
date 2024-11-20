@@ -35,7 +35,7 @@ Development Log (예시)
 
 ### Burndown Chart
 
-스프린트 1의 번다운 차트입니다. (*기존에 주어진 번다운 차트는 스프린트 별로 계산하기에, 스프린트 1 기간 내의 번다운 차트를 다시 작성하였습니다. [Sheet 참고](https://docs.google.com/spreadsheets/d/1-_pVbyEfGjM-JUC4j-jYQNady4EYxyELXO9fU0Pp_v4/edit?pli=1&gid=250431582#gid=250431582)*)
+스프린트 1의 번다운 차트입니다. (*기존에 주어진 번다운 차트는 스프린트 별로 계산하기에, 스프린트 1 기간 내의 번다운 차트를 다시 작성하였습니다. [Sheet 참고](https://docs.google.com/spreadsheets/d/1-_pVbyEfGjM-JUC4j-jYQNady4EYxyELXO9fU0Pp_v4/edit?gid=1533464390#gid=1533464390)*)
 
 <p align="center">
 <img width="450" src="https://github.com/user-attachments/assets/142c7066-2089-423f-97f5-ff708b054734"> <br>
