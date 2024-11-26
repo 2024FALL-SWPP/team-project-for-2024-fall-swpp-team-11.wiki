@@ -7,7 +7,7 @@
 - [Game Design Document (TBD)](Game-Design-Document)
 - [Design Pattern](Design-Pattern)
 - [Assets](Assets)
-- [용사-어쩌구-게임-소개](용사-어쩌구-게임-소개)
+- [용사 어쩌구 게임 소개](용사-어쩌구-게임-소개)
 
 ## Development Process
 - [Team Practices](Team-Practices)
