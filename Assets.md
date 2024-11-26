@@ -29,7 +29,7 @@
 | 던전 열쇠 | [3D 던전 열쇠 Asset](3D-던전-열쇠-Asset) | [2D 던전 열쇠 Asset](2D-던전-열쇠-Asset) |
 | 신분증 | [3D 신분증 Asset](3D-신분증-Asset) | [2D 신분증 Asset](2D-신분증-Asset) |
 | 진실의 돌 | [3D 진실의 돌 Asset](3D-진실의-돌-Asset) | [2D 진실의 돌 Asset](2D-진실의-돌-Asset) |
-| 피카츄의 꼬리 깃털 | [3D 피카츄의 꼬리 깃털 Asset](3D-피카츄의-꼬리-깃털-Asset) | [2D 피카츄의 꼬리 깃털 Asset](2D-피카츄의-꼬리-깃털-Asset) |
+| 피카츄의 꼬리 깃털 | [3D 피카츄의 꼬리 깃털 Asset](3D-피카츄의-꼬리-깃털-Asset) | - |
 | 드래곤의 날개 깃털 | [3D 드래곤의 날개 깃털 Asset](3D-드래곤의-날개-깃털-Asset) | [2D 드래곤의 날개 깃털 Asset](2D-드래곤의-날개-깃털-Asset) |
 | 드래곤 날개용 빗 | [3D 드래곤 날개용 빗 Asset](3D-드래곤-날개용-빗-Asset) | [2D 드래곤 날개용 빗 Asset](2D-드래곤-날개용-빗-Asset) |
 | 치유의 물약 | [3D 치유의 물약 Asset](3D-치유의-물약-Asset) | [2D 치유의 물약 Asset](2D-치유의-물약-Asset) |
