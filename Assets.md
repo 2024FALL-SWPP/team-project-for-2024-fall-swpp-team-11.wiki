@@ -33,7 +33,7 @@
 | 드래곤의 날개 깃털 | [3D 드래곤의 날개 깃털 Asset](3D-드래곤의-날개-깃털-Asset) | [2D 드래곤의 날개 깃털 Asset](2D-드래곤의-날개-깃털-Asset) |
 | 드래곤 날개용 빗 | [3D 드래곤 날개용 빗 Asset](3D-드래곤-날개용-빗-Asset) | [2D 드래곤 날개용 빗 Asset](2D-드래곤-날개용-빗-Asset) |
 | 치유의 물약 | [3D 치유의 물약 Asset](3D-치유의-물약-Asset) | [2D 치유의 물약 Asset](2D-치유의-물약-Asset) |
-| 베알라시스 꽃 | [3D 베알라시스 꽃 Asset](3D-베알라시스-꽃-Asset) | [2D 베알라시스 꽃 Asset](2D-베알라시스-꽃-Asset) |
+| 베알라시스 꽃 | [3D 베일라시스 꽃 Asset](3D-베일라시스-꽃-Asset) | [2D 베일라시스 꽃 Asset](2D-베일라시스-꽃-Asset) |
 | 세렌티스 꽃 | [3D 세렌티스 꽃 Asset](3D-세렌티스-꽃-Asset) | [2D 세렌티스 꽃 Asset](2D-세렌티스-꽃-Asset) |
 | 피닉스 로즈 꽃 | [3D 피닉스 로즈 꽃 Asset](3D-피닉스-로즈-꽃-Asset) | [2D 피닉스 로즈 꽃 Asset](2D-피닉스-로즈-꽃-Asset) |
 | 인페로스 꽃 | [3D 인페로스 꽃 Asset](3D-인페로스-꽃-Asset) | [2D 인페로스 꽃 Asset](2D-인페로스-꽃-Asset) |
