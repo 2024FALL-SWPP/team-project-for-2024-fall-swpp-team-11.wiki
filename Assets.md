@@ -4,12 +4,12 @@
 
 ## Hero
 | Name | 3D Asset | 2D Asset |
-|-|-|-|
+|-|:-:|:-:|
 | 용사 | [3D Hero Asset](3D-Hero-Asset) | [2D Hero Asset](2D-Hero-Asset)|
 
 ## NPC
 | Name | 3D Asset | 2D Asset |
-|------|----------|----------|
+|------|:----------:|:----------:|
 | 도서관 사서 | [3D 사서 Asset](3D-사서-Asset) | [2D 사서 Asset](2D-사서-Asset) |
 | 도서관 출입 명부 | [3D 출입 명부 Asset](3D-출입-명부-Asset) | [2D 출입 명부 Asset](2D-출입-명부-Asset) |
 | 상점 주인 | [3D 상점 주인 Asset](3D-상점-주인-Asset) | [2D 상점 주인 Asset](2D-상점-주인-Asset) |
@@ -23,9 +23,9 @@
 
 ## Items
 | Name | 3D Asset | 2D Asset |
-|------|----------|----------|
-| 이상한 묘약 | [3D 이상한 묘약 Asset](3D-이상한-묘약-Asset) | [2D 이상한 묘약 Asset](2D-이상한-묘약-Asset) |
-| 묘약의 해독제 | [3D 묘약의 해독제 Asset](3D-묘약의-해독제-Asset) | [2D 묘약의 해독제 Asset](2D-묘약의-해독제-Asset) |
+|------|:----------:|:----------:|
+| 이상한 묘약 | - | [2D 이상한 묘약 Asset](2D-이상한-묘약-Asset) |
+| 묘약의 해독제 | - | [2D 묘약의 해독제 Asset](2D-묘약의-해독제-Asset) |
 | 던전 열쇠 | [3D 던전 열쇠 Asset](3D-던전-열쇠-Asset) | [2D 던전 열쇠 Asset](2D-던전-열쇠-Asset) |
 | 신분증 | [3D 신분증 Asset](3D-신분증-Asset) | [2D 신분증 Asset](2D-신분증-Asset) |
 | 진실의 돌 | [3D 진실의 돌 Asset](3D-진실의-돌-Asset) | [2D 진실의 돌 Asset](2D-진실의-돌-Asset) |
@@ -39,15 +39,15 @@
 | 인페로스 꽃 | [3D 인페로스 꽃 Asset](3D-인페로스-꽃-Asset) | [2D 인페로스 꽃 Asset](2D-인페로스-꽃-Asset) |
 | 매직블럭 | [3D 매직블럭 Asset](3D-매직블럭-Asset) | [2D 매직블럭 Asset](2D-매직블럭-Asset) |
 | 크리스탈 바인드 | [3D 크리스탈 바인드 Asset](3D-크리스탈-바인드-Asset) | [2D 크리스탈 바인드 Asset](2D-크리스탈-바인드-Asset) |
-| 엘릭서 베일 | [3D 엘릭서 베일 Asset](3D-엘릭서-베일-Asset) | [2D 엘릭서 베일 Asset](2D-엘릭서-베일-Asset) |
-| 평범한 빗 | [3D 평범한 빗 Asset](3D-평범한-빗-Asset) | [2D 평범한 빗 Asset](2D-평범한-빗-Asset) |
+| 엘릭서 베일 | [3D 엘릭서 베일 Asset](3D-엘릭서-베일-Asset) | - |
+| 평범한 빗 | [3D 평범한 빗 Asset](3D-평범한-빗-Asset) | - |
 | 정령과 함께하는 마법 부여의 모든 것 | [3D 정령과 함께하는 마법 부여의 모든 것 Asset](3D-정령과-함께하는-마법-부여의-모든-것-Asset) | [2D 정령과 함께하는 마법 부여의 모든 것 Asset](2D-정령과-함께하는-마법-부여의-모든-것-Asset) |
-| 고양이용 빗 | [3D 고양이용 빗 Asset](3D-고양이용-빗-Asset) | [2D 고양이용 빗 Asset](2D-고양이용-빗-Asset) |
+| 고양이용 빗 | [3D 고양이용 빗 Asset](3D-고양이용-빗-Asset) | - |
 
 
 ## Scenes
 | Name | 3D Asset | 2D Asset |
-|------|----------|----------|
+|------|:----------:|:----------:|
 | 마을 | [3D 마을 Asset](3D-마을-Asset) | [2D 마을 Asset](2D-마을-Asset) |
 | 용사의 집 | [3D 용사의 집 Asset](3D-용사의-집-Asset) | [2D 용사의 집 Asset](2D-용사의-집-Asset) |
 | 던전 | [3D 던전 Asset](3D-던전-Asset) | [2D 던전 Asset](2D-던전-Asset) |
@@ -58,7 +58,7 @@
 
 ## UI
 | Name | 3D Asset | 2D Asset |
-|------|----------|----------|
+|------|:----------:|:----------:|
 | 인벤토리 창 | [3D 인벤토리 창 Asset](3D-인벤토리-창-Asset) | [2D 인벤토리 창 Asset](2D-인벤토리-창-Asset) |
 | 대화 창 | [3D 대화 창 Asset](3D-대화-창-Asset) | [2D 대화 창 Asset](2D-대화-창-Asset) |
 | 퀘스트 창 | [3D 퀘스트 창 Asset](3D-퀘스트-창-Asset) | [2D 퀘스트 창 Asset](2D-퀘스트-창-Asset) |
@@ -67,5 +67,5 @@
 
 ## Sounds
 | Name | Asset |
-|-|-|
+|-|:-:|
 | 마을 배경 음악 | [마을 배경 음악 Asset](마을-배경-음악-Asset)|
