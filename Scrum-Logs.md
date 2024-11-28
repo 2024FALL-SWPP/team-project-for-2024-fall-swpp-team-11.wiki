@@ -22,3 +22,4 @@
 |[4th scrum (Sprint 2)](4th-scrum-sprint-2)|2024/11/16|1h|All|
 |[1st scrum (Sprint 3)](1st-scrum-sprint-3)|2024/11/21|30min|All|
 |[2nd scrum (Sprint 3)](2nd-scrum-sprint-3)|2024/11/25|1h|All|
+|[3rd scrum (Sprint 3)](3rd-scrum-sprint-3)|2024/11/28|20min|All|
