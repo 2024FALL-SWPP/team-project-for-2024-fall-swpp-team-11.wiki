@@ -7,12 +7,11 @@
 - [용사 어쩌구 게임 소개](용사-어쩌구-게임-소개)
 - [Design Pattern](Design-Pattern)
 - [Assets](Assets)
-- [Game Tests](Game-Tests)
-
 
 ## Development Process
 - [Team Practices](Team-Practices)
 - [Github Usage Guide](Github-Usage-Guide)
+- [Game Tests](Game-Tests)
 - [CI/CD (TBD)](CI-CD)
 
 ## Project Logs
