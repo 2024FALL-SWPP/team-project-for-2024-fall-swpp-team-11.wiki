@@ -5,9 +5,9 @@
 ## Documents
 - [Project Proposal](Project-Proposal)
 - [용사 어쩌구 게임 소개](용사-어쩌구-게임-소개)
-- [Game Design Document (TBD)](Game-Design-Document)
 - [Design Pattern](Design-Pattern)
 - [Assets](Assets)
+- [Game Tests](Game-Tests)
 
 
 ## Development Process
