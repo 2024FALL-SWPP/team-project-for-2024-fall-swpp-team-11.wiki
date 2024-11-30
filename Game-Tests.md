@@ -2,20 +2,20 @@
 
 ## Character & Camera
 
-## Crafting
+## NPC
+
+## Quest
 
 ## Dialogue
 
 ## Inventory
 
-## Main Menu
-
-## MiniGame
-
-## NPC
-
-## Quest
-
 ## Save & Load
 
 ## Scene Transition
+
+## Crafting
+
+## MiniGame
+
+## Main Menu
