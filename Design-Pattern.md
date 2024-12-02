@@ -311,8 +311,34 @@ public class ConditionsDialogueNode : DialogueNode
 }
 ```
 
-## 5. Other Features
-### 5.1. UI Components - SRP
+## 5. Save System
+### 5.1. Observer Pattern
+저장 복원을 관리하는 `SaveManager`에서는 `event` 기반의 observer pattern을 활용하였습니다. Status를 persistent하게 관리할 필요가 있는 inventory, quest, scene data 등을 관리하는 Manager object들은 생성 시에 `SaveManger.save`와 `SaveManger.load`를 subscribe하고, `SaveManger`는 주기적으로 해당 `event`들을 invoke함으로써 notify합니다.
+
+```csharp
+public class SaveManager : SingletonManager<SaveManager>
+{
+    public static event System.Action save;
+    public static event System.Action load;
+    ...
+}
+
+public class InventoryManager : SingletonManager<InventoryManager>
+{
+    ...
+    protected override void Awake()
+    {
+        ...
+        SaveManager.save += SaveInventory; // subscribe
+        SaveManager.load += async () => await LoadInventoryAsync(); // subscribe
+        ...
+    }
+...
+}
+```
+
+## 6. Other Features
+### 6.1. UI Components - SRP
 `SingletonManager`는 게임 상태에 변경에 대한 API만 구현하여 제공하고 (ex. 아이템 습득, 퀘스트 수락 등), 실제 유저가 경험하는 UI와 관련된 부분은 시스템마다 UI Component를 구현하여 해당 객체에게 위임하였습니다.
 ```csharp
 public class InventoryManager : SingletonManager<InventoryManager>
@@ -329,20 +355,38 @@ public class InventoryManager : SingletonManager<InventoryManager>
 #### 고려 사항
 현재는 대화, 퀘스트, 인벤토리 등 시스템마다 UI 구현을 위한 interface가 달라 UI Component를 일관성있게 관리하고 있지 않습니다. 추후 코드 리팩토링을 통해 공통된 interface를 설계하고, DIP를 지향할 예정입니다.
 
-### 5.2. Inventory System
+### 6.2. Character Status System - Observer
+체력, 돈 등 character status를 관리하는 manager object는 `event`를 정의하여, 해당 값이 바뀔 때마다 UI component에게 notify합니다.
+```csharp
+public class CharacterStatusManager : SingletonManager<CharacterStatusManager>
+{
+    public int Health { get; private set; }
+    public event Action<int> OnHealthChanged;
+
+    // Money-related variables
+    public int Money { get; private set; }
+    public event Action<int> OnMoneyChanged;
+    ...
+}
+```
+
+### 6.3. Inventory System
 #### InventoryData - Adapter
 `InventoryManager`와 `InventoryUI`는 `InventoryData`를 매개로 소통하지만, 실제 아이템인 `ItemData`는 `List`형태로 관리되고 있습니다. `InventoryData`는 둘의 Adapter와 유사한 역할을 합니다. 추후에 시스템 별 데이터를 추상화하는 `Data`와 같은 인터페이스가 설계되었을 때, adapter로서의 역할이 강화될 수 있습니다.
-#### InventoryItem DragHandler : SRP
-현재 인벤토리 안에 존재하는 `InventoryItem`은 더 나은 사용자 경험을 위해 드래그 & 드롭이 가능합니다. 이를 위해 `InventoryItem`은 드래그를 위한 기능 구현을 `dragHandler`로 위임합니다.
+#### InventoryItem DragHandler : SRP & Adapter
+현재 인벤토리 안에 존재하는 `InventoryItem`은 더 나은 사용자 경험을 위해 드래그 & 드롭이 가능합니다. 이를 위해 `InventoryItem`은 드래그를 위한 기능 구현을 `dragHandler`로, 마우스 포인터와 관련된 기능은 `itemPointerHandler`로 위임합니다.
+```csharp
+public class InventoryItem : MonoBehaviour
+{
+    private ItemDragHandler dragHandler;
+    private ItemPointerHandler itemPointerHandler;
+    ...
+}
+```
+`ItemDragHandler`와 `ItemPointerHandler`는 `abstract class`인 `DragHandler`와 `PointerHandler`를 구현합니다. 이 두 클래스는 Unity system의 `IPointerEnterHandler`, `IPointerExitHandler` 등 interface와 저희 게임 내 class 간의 adapter 역할을 합니다.
 
-## 6. 추가하고자 하는 설계
-### 6.1. `InventoryItem` 에서 `Draggable`을 분리 - SRP
-현재는 `InventoryItem`이 `IDragHandler` 등을 직접 상속받아 `dragHandler`를 통해 인터페이스를 직접 구현하고 있습니다. 추후에 드래그 기능이 필요한 객체가 추가된다면, SRP를 강화하기 위해 `Draggable` 클래스를 정의하여 책임을 분리할 수 있습니다.
-
-### 6.2. SaveSystem - OCP + DIP
-저장 및 복원 시스템을 담당하는 `SaveSystem` 클래스는 시스템별로 `SaveInventoryData`와 같은 메소드를 직접 구현하고 있습니다. 저장 기능이 저장 대상(Data)의 타입에 의존하지 않도록 하기 위해 `SaveData` 인터페이스를 정의하고, `SaveSystem`은 `SaveData`만을 받아 저장하면 DIP를 지향할 수 있습니다. 또한, 새로운 시스템이 구현되었을 때에도 `SaveSystem` 코드는 수정할 필요 없이 `SaveData`를 상속받는 저장 대상만을 구현하면 되므로 OCP 역시 준수할 수 있습니다.
-
-### 6.3. NPC와 Quest의 의존성 분리
+## 7. 추가하고자 하는 설계
+### 7.1. NPC와 Quest의 의존성 분리
 현재는 `NPC`는 하나의 `QuestNodes` 객체를 가지고 있고, `DialogueManager`는 NPC에 지정된 `QuestNodes.questData`의 `QuestStatus`를 `QuestManager`에게 질의하여, 상태에 맞는 대화 노드에서 대화를 시작합니다.
 <div align="center">
 <img width="700" src="https://github.com/user-attachments/assets/ed142963-fc6d-484d-ba78-b808c17f09c4"> <br>
