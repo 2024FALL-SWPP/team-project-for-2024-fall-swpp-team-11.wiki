@@ -115,3 +115,4 @@ Team 11의 Rebirth 프로젝트에 적용한 테스트에 대하여 설명합니
 - ESC 버튼 바인딩 확인 완료
 
 ## 4. 전체 테스트 기록
+`dev` branch에 대한 전체 테스트 기록은 [Test Sheet](https://docs.google.com/spreadsheets/d/1-_pVbyEfGjM-JUC4j-jYQNady4EYxyELXO9fU0Pp_v4/edit?usp=sharing)에서 확인할 수 있습니다.
