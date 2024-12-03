@@ -24,7 +24,17 @@ Team 11의 Rebirth 프로젝트에 적용한 테스트에 대하여 설명합니
 ## 2. 스프린트 3의 테스트
 스프린트 3에서는 CI가 갖추어져 있지 않아, 모든 PR마다 전체 단위 테스트, 통합 테스트 케이스를 적용하여 정상 작동 여부를 확인하지 못하였습니다. 따라서, 각 PR에 대해서는 기능 테스트를 진행하고, 간단한 회귀 테스트를 수동으로 진행하였습니다. 그리고 스프린트 3 마감 직전에 `dev` 브랜치의 작업 내용을 대상으로 단위 테스트, 통합 테스트를 모든 팀원이 진행하여 정상 작동 여부를 확인하였습니다.
 
-## 3. PR 별 테스트 기록
+## 3. 테스트 개선 사항
+### 유닛 테스트와 통합 테스트의 분리
+현재 각 팀원이 병렬적으로 테스트 케이스를 작성하고 있어, 유닛 테스트와 통합 테스트 사이의 엄격한 분리가 이루어지지 않고 있습니다. 스프린트 4에서는 테스트 시스템을 리팩토링하여 시스템 내의 유닛 테스트, 시스템 간의 통합 테스트를 구분할 예정입니다.
+
+### 테스트 케이스 작성자와 테스트 수행자의 분리
+현재는 테스트 케이스를 작성한 개발자가 테스트를 수행하는 경우 역시 존재합니다. 하지만 이러한 상황에서는 엣지 케이스를 찾아내기 어려울 수 있으므로, 스프린트 4에서는 테스트 케이스 작성자와 수행자를 구분할 예정입니다.
+
+### CI 구축
+현재 새로운 기능 PR에 대한 기능 및 회귀 테스트를 수동으로 진행하고 있습니다. 이는 프로젝트 진행에 있어 큰 시간적 오버헤드가 됩니다. 스프린트 4에서는 적어도 회귀 테스트는 자동화하여, 기능 구현에 집중할 수 있도록 개선할 예정입니다.
+
+## 4. PR 별 테스트 기록
 
 ### #85. Secret Passage ([PR](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-11/pull/85))
 **1차 기능 테스트 실패**
@@ -114,5 +124,70 @@ Team 11의 Rebirth 프로젝트에 적용한 테스트에 대하여 설명합니
 - Main Menu 씬에서 각 버튼 클릭 후 작동 확인 완료
 - ESC 버튼 바인딩 확인 완료
 
-## 4. 전체 테스트 기록
+## 5. 전체 테스트 기록
 `dev` branch에 대한 전체 테스트 기록은 [Test Sheet](https://docs.google.com/spreadsheets/d/1-_pVbyEfGjM-JUC4j-jYQNady4EYxyELXO9fU0Pp_v4/edit?usp=sharing)에서 확인할 수 있습니다.
+
+### Character
+캐릭터 움직임, 상태창, 관련 사운드 시스템에 대한 유닛 및 통합 테스트를 완료하였습니다.
+
+<div align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/1cb5a8e9-9d72-4305-8b69-87dd67695643"> <br>
+<caption><strong>Character Test</strong></caption>
+</div><br>
+
+### Craft
+2D/3D 마법진을 이용한 아이템 조합 관련 유닛, 통합 테스트를 완료하였습니다.
+<div align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/27f26b26-7e33-430d-a513-b698018cf5cc"> <br>
+<caption><strong>Craft Test</strong></caption>
+</div><br>
+
+### Dialogue, NPC
+NPC 대화에 대한 유닛 테스트를 완료하였습니다. 퀘스트와의 통합 테스트 및 실제 퀘스트 컨텐츠 E2E 테스트는 스프린트 4에서 진행할 예정입니다.
+<div align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/c2eabfa8-c78b-4ef4-9999-773fffeac6f2"> <br>
+<caption><strong>Dialogue, NPC Test</strong></caption>
+</div><br>
+
+### Quest
+Quest 시스템에 대한 유닛 테스트를 완료하였습니다.
+<div align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/6116520c-7b8e-49f5-a3d6-a6974b00f42f"> <br>
+<caption><strong>Quest Test</strong></caption>
+</div><br>
+
+### Scene Transition
+포탈을 이용한 씬 이동에 대한 유닛 테스트를 완료하였습니다.
+<div align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/a8ecff4f-9dc2-4cc1-a06b-ab8f4c972800"> <br>
+<caption><strong>Scene Transition Test</strong></caption>
+</div><br>
+
+### Inventory
+인벤토리 시스템에 대한 유닛 테스트를 완료하였습니다. 양이 많아 일부만 발췌하였습니다. [Test Sheet](https://docs.google.com/spreadsheets/d/1-_pVbyEfGjM-JUC4j-jYQNady4EYxyELXO9fU0Pp_v4/edit?usp=sharing) 참고 바랍니다.
+<div align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/41070f7a-22d8-4f82-bbdf-18979f17c3f6"> <br>
+<caption><strong>Inventory Test</strong></caption>
+</div><br>
+
+### Main Menu
+메인 메뉴에 대한 유닛 테스트 및 저장 복원 시스템과의 통합 테스트를 완료하였습니다.
+<div align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/6bd3e9d2-a94d-4b0d-ad11-04bf5622593a"> <br>
+<caption><strong>Main Menu Test</strong></caption>
+</div><br>
+
+### Save & Load
+저장 복원 시스템에 대한 유닛 테스트를 완료하였습니다. 해당 시스템과 다른 시스템의 통합 테스트는 스프린트 4에서 본격적으로 진행할 예정입니다.
+<div align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/7d95cdec-e900-4708-8afa-d1d8e979291e"> <br>
+<caption><strong>Save & Load Test</strong></caption>
+</div><br>
+
+### Store
+상점 시스템에 대한 유닛 테스트, 인벤토리 및 게임 상태와의 통합 테스트를 완료하였습니다.
+<div align="center">
+<img width="1000" src="https://github.com/user-attachments/assets/eaf449f6-d178-444c-90e1-55b7d4eb3f81"> <br>
+<caption><strong>Store Test</strong></caption>
+</div><br>
+
