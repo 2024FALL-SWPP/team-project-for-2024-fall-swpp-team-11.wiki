@@ -127,6 +127,8 @@ Team 11의 Rebirth 프로젝트에 적용한 테스트에 대하여 설명합니
 ## 5. 전체 테스트 기록
 `dev` branch에 대한 전체 테스트 기록은 [Test Sheet](https://docs.google.com/spreadsheets/d/1-_pVbyEfGjM-JUC4j-jYQNady4EYxyELXO9fU0Pp_v4/edit?usp=sharing)에서 확인할 수 있습니다.
 
+한편, 모든 테스트는 영상으로 촬영하였으며, 영상은 [Slack Test 스레드](https://2024fallswppimo.slack.com/archives/C07J19NHCGP/p1733152182267369)에서 확인할 수 있습니다.
+
 ### Character
 캐릭터 움직임, 상태창, 관련 사운드 시스템에 대한 유닛 및 통합 테스트를 완료하였습니다.
 
