@@ -311,8 +311,98 @@ public class ConditionsDialogueNode : DialogueNode
 }
 ```
 
-## 5. Save System
-### 5.1. Observer Pattern
+## 5. Inventory System
+인벤토리 시스템은 Scene에서 아이템을 획득하게 되면 해당 아이템이 가지고 있던 ItemData가 InventoryManager에 전달되고, 그 ItemData를 기반으로
+데이터의 관리와 UI 렌더링이 이뤄지게 됩니다. 이 때, UI 렌더링 과정에서 InventoryItem 객체를 생성해서 보여주기때문에 사용자 화면에서 아이템이 표시되게 됩니다.
+그렇기때문에 이 다량의 AddItem, RemoveItem을 해야하는 상황에서 InventoryItem 객체가 계속 생성/제거되어야 합니다. 특히 전체 InventoryUI를 다시 렌더링해야하는
+상황에서 너무 많은 부하가 걸릴 수 있다고 판단했습니다.
+
+```c#
+using UnityEngine;
+
+[CreateAssetMenu(fileName = "New Item", menuName ="Item/Create New Item")]
+public class ItemData : ScriptableObject
+{
+    public string itemName;
+    public string description;
+    public Dimension dimension;
+    public Sprite icon;
+    public GameObject prefab;
+}
+
+```
+
+```c#
+using UnityEngine;
+using UnityEngine.UI;
+
+public class InventoryItem : MonoBehaviour
+{
+    public ItemData itemData;
+    private Image itemIcon;
+    private ItemDragHandler itemdragHandler;
+    private ItemPointerHandler itemPointerHandler;
+
+    private void Awake()
+    {
+        itemIcon = GetComponent<Image>();
+        SetupComponents();
+    }
+
+    private void SetupComponents()
+    {
+        itemdragHandler = GetComponent<ItemDragHandler>();
+        itemPointerHandler = GetComponent<ItemPointerHandler>();
+    }
+
+    public void Initialize(ItemData data)
+    {
+        SetupComponents();
+        itemData = data;
+        itemIcon.sprite = data.icon;
+        itemdragHandler.itemData = data;
+        itemPointerHandler.itemData = data;
+    }
+}
+
+```
+
+### 5.1 Object Pool Pattern
+이렇게 오브젝트가 계속해서 생성 제거되어야하는 상황에서 큰 부하를 막기 위해 저희는 Object Pool Pattern을 적용하기로 하였습니다.
+Object Pool Pattern을 적용하게되면 초기에 Instantiate()을 통해서 여러 개의 객체를 생성하지만 RemoveItem이 불리는 것과 같은 상황에서
+객체의 자원을 해제하지않고 itemPool에 반환함으로써 추후 다시 Instantiate() 없이 이미 생성된 객체를 사용할 수 있어 효율적인 데이터 관리가 가능합니다.
+
+```c#
+using System.Collections.Generic;
+using UnityEngine;
+
+public class InventoryItemPool : MonoBehaviour
+{
+    [SerializeField] private GameObject inventoryItemPrefab;
+    private Queue<GameObject> itemPool = new Queue<GameObject>();
+
+    public GameObject GetItem()
+    {
+        if (itemPool.Count > 0)
+        {
+            GameObject item = itemPool.Dequeue();
+            item.SetActive(true);
+            return item;
+        }
+        return Instantiate(inventoryItemPrefab);
+    }
+
+    public void ReturnItem(GameObject item)
+    {
+        item.SetActive(false);
+        itemPool.Enqueue(item);
+    }
+}
+
+```
+
+## 6. Save System
+### 6.1. Observer Pattern
 저장 복원을 관리하는 `SaveManager`에서는 `event` 기반의 observer pattern을 활용하였습니다. Status를 persistent하게 관리할 필요가 있는 inventory, quest, scene data 등을 관리하는 Manager object들은 생성 시에 `SaveManger.save`와 `SaveManger.load`를 subscribe하고, `SaveManger`는 주기적으로 해당 `event`들을 invoke함으로써 notify합니다.
 
 ```csharp
@@ -337,8 +427,8 @@ public class InventoryManager : SingletonManager<InventoryManager>
 }
 ```
 
-## 6. Other Features
-### 6.1. UI Components - SRP
+## 7. Other Features
+### 7.1. UI Components - SRP
 `SingletonManager`는 게임 상태에 변경에 대한 API만 구현하여 제공하고 (ex. 아이템 습득, 퀘스트 수락 등), 실제 유저가 경험하는 UI와 관련된 부분은 시스템마다 UI Component를 구현하여 해당 객체에게 위임하였습니다.
 ```csharp
 public class InventoryManager : SingletonManager<InventoryManager>
@@ -355,7 +445,7 @@ public class InventoryManager : SingletonManager<InventoryManager>
 #### 고려 사항
 현재는 대화, 퀘스트, 인벤토리 등 시스템마다 UI 구현을 위한 interface가 달라 UI Component를 일관성있게 관리하고 있지 않습니다. 추후 코드 리팩토링을 통해 공통된 interface를 설계하고, DIP를 지향할 예정입니다.
 
-### 6.2. Character Status System - Observer
+### 7.2. Character Status System - Observer
 체력, 돈 등 character status를 관리하는 manager object는 `event`를 정의하여, 해당 값이 바뀔 때마다 UI component에게 notify합니다.
 ```csharp
 public class CharacterStatusManager : SingletonManager<CharacterStatusManager>
@@ -370,7 +460,7 @@ public class CharacterStatusManager : SingletonManager<CharacterStatusManager>
 }
 ```
 
-### 6.3. Inventory System
+### 7.3. Inventory System
 #### InventoryData - Adapter
 `InventoryManager`와 `InventoryUI`는 `InventoryData`를 매개로 소통하지만, 실제 아이템인 `ItemData`는 `List`형태로 관리되고 있습니다. `InventoryData`는 둘의 Adapter와 유사한 역할을 합니다. 추후에 시스템 별 데이터를 추상화하는 `Data`와 같은 인터페이스가 설계되었을 때, adapter로서의 역할이 강화될 수 있습니다.
 #### InventoryItem DragHandler : SRP & Adapter
