@@ -136,8 +136,8 @@ GridCell, InventoryItemPool, ItemDragHandler 등으로 역할이 분리되어 �
 
 ## 2.3. 주요 개선 사항
 ### 2.3.1. 퀘스트 UI
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/e4dcf0e6-34b8-4b6b-91cf-5575e5bdeb91" />
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/e8e1b665-272b-4a90-9071-23f3990d5f00" />
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/e4dcf0e6-34b8-4b6b-91cf-5575e5bdeb91" />
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/e8e1b665-272b-4a90-9071-23f3990d5f00" />
 (변경 전 / 변경 후)
 
 
@@ -145,8 +145,8 @@ GridCell, InventoryItemPool, ItemDragHandler 등으로 역할이 분리되어 �
 - 기능적 명확성 증가: 퀘스트 상단에 배치된 "QUEST" 배너가 퀘스트 화면임을 직관적으로 알리며, UI의 기능을 명확히 했습니다.
 
 ### 2.3.2. 설정창 UI
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/c226cc2b-2796-4345-98f2-ac54a7246bd2" />
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/fd18a5bb-d5fb-4133-8830-87fad25ccebb" />
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/c226cc2b-2796-4345-98f2-ac54a7246bd2" />
+<img height="250" alt="image" src="https://github.com/user-attachments/assets/fd18a5bb-d5fb-4133-8830-87fad25ccebb" />
 (변경 전 / 변경 후)
 
 
