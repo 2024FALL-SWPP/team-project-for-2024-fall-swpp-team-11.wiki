@@ -8,3 +8,5 @@
 |[디자인 패턴](Design-Pattern)|
 |[테스트](Game-Tests)|
 |[리팩토링](Refactor)|
+|[최종 문서](Final-Document)|
+|[게임 사용 설명서](게임-사용-설명서)|
