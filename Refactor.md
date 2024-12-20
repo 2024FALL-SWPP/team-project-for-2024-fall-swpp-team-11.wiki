@@ -113,7 +113,7 @@ public GameObject GetItem()
 inventoryDataContainer.SortItems(item => item.itemName, currentDimension);
 ```
 
-## 4. 평가 및 결론
+## 4. 개선 효과
 
 ### 4.1 구조적 개선
 
