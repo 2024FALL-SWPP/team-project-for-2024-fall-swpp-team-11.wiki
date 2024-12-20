@@ -9,6 +9,7 @@
 - [Assets](Assets)
 - [Refactor](Refactor)
 - [Final Document](Final-Document)
+- [게임 사용 설명서](게임-사용-설명서)
 
 ## Development Process
 - [Team Practices](Team-Practices)
