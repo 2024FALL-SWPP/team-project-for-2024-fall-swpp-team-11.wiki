@@ -145,8 +145,8 @@ GridCell, InventoryItemPool, ItemDragHandler 등으로 역할이 분리되어 �
 - 기능적 명확성 증가: 퀘스트 상단에 배치된 "QUEST" 배너가 퀘스트 화면임을 직관적으로 알리며, UI의 기능을 명확히 했습니다.
 
 ### 2.3.2. 설정창 UI
-<img height="220" alt="image" src="https://github.com/user-attachments/assets/c226cc2b-2796-4345-98f2-ac54a7246bd2" />
-<img height="220" alt="image" src="https://github.com/user-attachments/assets/fd18a5bb-d5fb-4133-8830-87fad25ccebb" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/c226cc2b-2796-4345-98f2-ac54a7246bd2" />
+<img height="200" alt="image" src="https://github.com/user-attachments/assets/fd18a5bb-d5fb-4133-8830-87fad25ccebb" />
 (변경 전 / 변경 후)
 
 
@@ -156,7 +156,7 @@ GridCell, InventoryItemPool, ItemDragHandler 등으로 역할이 분리되어 �
 
 ### 2.3.3. 상점 UI
 <img height="300" alt="image" src="https://github.com/user-attachments/assets/9e3e2230-b562-4f0a-a6ec-3f8b75ffd797" />
-<img height="300" alt="image" src="https://github.com/user-attachments/assets/9a31caff-4316-4688-8c2f-be8283bbfb5b" />
+<img height="300" alt="image" src="https://github.com/user-attachments/assets/92238ad5-a7bf-4981-94bd-35cce6da6dd1" />
 
 (변경 전 / 변경 후)
 
