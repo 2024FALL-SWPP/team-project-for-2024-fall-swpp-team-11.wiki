@@ -1,4 +1,4 @@
-# Rebirth Project Final Documentation
+# Team 11 Rebirth Project Final Documentation
 
 # I. Project Proposal
 Rebirth 프로젝트에 대한 제안서입니다.
